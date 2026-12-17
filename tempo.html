@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tempo: Gamifying exercise | Maria</title>
+  <meta name="description" content="Tempo is an app for my family's yearly exercise challenge. Everyone logs their workouts, tracks their progress and sees how they rank.">
+  <meta name="theme-color" content="#0f1114">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Paths assume this file sits in the project root, next to index.html -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/case-study.css">
+  <script src="js/case-study.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#overview">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__logo" href="index.html" aria-label="Maria Vilela, back to home">maria vilela</a>
+      <ul class="nav__links">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)">Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="overview">
+
+    <!--
+      IMAGE FILES (all in /images). Swap the placeholders for your real exports, keeping the same filenames.
+
+      Hero          tempologo.png (shared with the home page) · tempohero.png (square, 3072 x 3072; shown in full, centred below the title)
+      Wireframes    tempowireone.png … tempowirefive.png      (Home, Rankings, Log exercise, Album, Profile)
+      Final screens temposcreenone.png … temposcreenfive.png  (same order as the wireframes)
+    -->
+
+    <!-- ============ HERO ============ -->
+    <section class="cs-hero container" aria-label="Project overview">
+      <img class="cs-hero__logo" src="images/tempologo.png" alt="Tempo">
+      <h1 class="cs-hero__title">Gamifying exercise</h1>
+      <img class="cs-hero__img" src="images/tempohero.png" alt="Screens from the Tempo app: the home screen and the rankings podium.">
+    </section>
+
+    <!-- ============ LONG TITLE + KEY FACTS ============ -->
+    <section class="cs-intro container" aria-label="Summary">
+      <h2 class="cs-statement">My family's yearly exercise challenge, turned into an app where everyone logs, tracks and competes.</h2>
+
+      <dl class="cs-facts">
+        <div>
+          <dt>Role</dt>
+          <dd>UX/UI designer</dd>
+        </div>
+        <div>
+          <dt>Timeframe</dt>
+          <dd>About 3 months, finalized November 2026</dd>
+        </div>
+        <div>
+          <dt>Team</dt>
+          <dd>Just me, with feedback from my family</dd>
+        </div>
+        <div>
+          <dt>Scope</dt>
+          <dd>Wireframes, UX design, UI design</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ============ WHY ============ -->
+    <section class="cs-section container" aria-labelledby="why-title">
+      <h2 class="cs-section__title" id="why-title">Why I built it</h2>
+      <div class="cs-section__body">
+        <p>My immediate family is seven people, and we were all feeling pretty sedentary. So we came up with a competition to motivate ourselves to exercise.</p>
+        <p>Every year, we set a goal for how many days we’ll exercise and try to hit it before the year is over. It has turned into a family tradition, and the competition is what keeps all of us moving.</p>
+      </div>
+    </section>
+
+    <!-- ============ PROBLEM ============ -->
+    <section class="cs-section container" aria-labelledby="problem-title">
+      <h2 class="cs-section__title" id="problem-title">The problem</h2>
+      <div class="cs-section__body">
+        <p>We started out using WhatsApp, but it was hard to keep track of who had done what in real time.</p>
+        <p>The next year, we tried a couple of apps. None of them worked well enough for this very specific type of goal.</p>
+      </div>
+    </section>
+
+    <!-- ============ SOLUTION ============ -->
+    <section class="cs-section container" aria-labelledby="solution-title">
+      <h2 class="cs-section__title" id="solution-title">The solution</h2>
+      <div class="cs-section__body">
+        <p>Tempo is an app designed in Figma where you can log all of your exercise. It tracks how far you’ve come in the challenge and shows how you’re placed among the other competitors.</p>
+      </div>
+    </section>
+
+    <!-- ============ WIREFRAMES ============ -->
+    <section class="cs-section cs-section--wide container" aria-labelledby="wireframes-title">
+      <h2 class="cs-section__title" id="wireframes-title">Wireframes</h2>
+      <div class="cs-section__body">
+        <p>Five wireframes mapped out the core screens before I moved into the visual design.</p>
+      </div>
+
+      <div class="cs-grid5">
+        <figure class="cs-figure">
+          <img src="images/tempowireone.png" alt="Wireframe of the home screen.">
+          <figcaption>Home</figcaption>
+        </figure>
+        <figure class="cs-figure">
+          <img src="images/tempowiretwo.png" alt="Wireframe of the rankings screen.">
+          <figcaption>Rankings</figcaption>
+        </figure>
+        <figure class="cs-figure">
+          <img src="images/tempowirethree.png" alt="Wireframe of the log exercise screen.">
+          <figcaption>Log exercise</figcaption>
+        </figure>
+        <figure class="cs-figure">
+          <img src="images/tempowirefour.png" alt="Wireframe of the album screen.">
+          <figcaption>Album</figcaption>
+        </figure>
+        <figure class="cs-figure">
+          <img src="images/tempowirefive.png" alt="Wireframe of the profile screen.">
+          <figcaption>Profile</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ FAMILY FEEDBACK ============ -->
+    <section class="cs-section cs-section--wide container" aria-labelledby="feedback-title">
+      <h2 class="cs-section__title" id="feedback-title">User feedback</h2>
+      <div class="cs-section__body">
+        <p>I asked my family what they liked and what they felt was missing. These are the five things that came up.</p>
+      </div>
+
+      <ul class="cs-feedback">
+        <li class="cs-note">
+          <h3 class="cs-note__title">Latest update on the home page</h3>
+          <p>The newest photo from the group sits right on the home screen.</p>
+        </li>
+        <li class="cs-note">
+          <h3 class="cs-note__title">Your personal pace</h3>
+          <p>A tile that tells you whether you’re ahead of or behind schedule.</p>
+        </li>
+        <li class="cs-note">
+          <h3 class="cs-note__title">Exercise streak</h3>
+          <p>A running count of how many days in a row you’ve exercised.</p>
+        </li>
+        <li class="cs-note">
+          <h3 class="cs-note__title">Runner-ups</h3>
+          <p>The podium shows the top three, and everyone else is listed below with their progress.</p>
+        </li>
+        <li class="cs-note">
+          <h3 class="cs-note__title">Activity types when logging</h3>
+          <p>You pick what kind of exercise you did each time you log a day.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ REFLECTION ============ -->
+    <section class="cs-section container" aria-labelledby="reflection-title">
+      <h2 class="cs-section__title" id="reflection-title">What I learned</h2>
+      <div class="cs-section__body">
+        <p>Designing for my own family meant the feedback was fast and honest. Every note pointed at a specific moment in the app.</p>
+        <p>It also showed me how much a very specific goal can shape an interface. The apps we tried before weren’t built around our challenge, so every screen in Tempo comes back to the same two questions: how far have I come, and where do I stand?</p>
+      </div>
+    </section>
+
+    <!-- ============ FINAL SCREENS (horizontal scroller) ============ -->
+    <section class="cs-screens" aria-labelledby="screens-title">
+      <div class="cs-screens__top container">
+        <div>
+          <h2 class="cs-section__title" id="screens-title">The final screens</h2>
+          <p class="cs-screens__hint">Scroll or drag to see all five.</p>
+        </div>
+        <div class="cs-screens__controls">
+          <button class="cs-btn" type="button" data-scroll="-1" aria-label="Previous screen">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="cs-btn" type="button" data-scroll="1" aria-label="Next screen">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="cs-scroller" tabindex="0" role="region" aria-label="Tempo final screens, scrolls horizontally">
+        <figure class="cs-slide">
+          <img src="images/tempotwo.png" alt="Home screen with a 90 days this year progress card, this week's workouts, streak and pace tiles, a group leaderboard and the latest group update.">
+          <figcaption>Home</figcaption>
+        </figure>
+        <figure class="cs-slide">
+          <img src="images/tempoone.png" alt="Rankings screen with a podium showing Maya first, Jordan second and Avery third, and a runner-ups list below.">
+          <figcaption>Rankings</figcaption>
+        </figure>
+        <figure class="cs-slide">
+          <img src="images/tempothree.png" alt="Log new exercise screen with a proof photo upload, activity type chips, and date and duration fields.">
+          <figcaption>Log exercise</figcaption>
+        </figure>
+        <figure class="cs-slide">
+          <img src="images/tempofour.png" alt="Album screen with a row of filters by person and a two-column grid of workout photos.">
+          <figcaption>Album</figcaption>
+        </figure>
+        <figure class="cs-slide">
+          <img src="images/tempofive.png" alt="Profile screen with a yearly goal card, three stat tiles and an achievements list.">
+          <figcaption>Profile</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>

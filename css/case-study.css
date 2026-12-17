@@ -1,0 +1,322 @@
+/* ==========================================================================
+   Case study pages
+   Loaded after styles.css, which provides the tokens, header, .container and
+   .rule. Written to be shared by every case study (Tempo, Spruce, D.I.S.C.O.,
+   S.P.I.E.S.).
+   ========================================================================== */
+:root {
+  /* Tempo's palette, sampled from the app screens */
+  --tempo-orange: #e95e2a;
+  --tempo-yellow: #f4b73f;
+  --tempo-blue: #7b93d2;
+  --tempo-green: #6dd03e;
+  --surface: #16181c;
+}
+
+/* ==========================================================================
+   Hero: logo, then the short title, then the project picture, all centred on
+   the page background. The picture is square (3072 x 3072) and is shown in
+   full; change --hero-img-width to make it larger or smaller.
+   ========================================================================== */
+.cs-hero {
+  --hero-img-width: 48rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: clamp(2.5rem, 6vw, 4.5rem);
+  text-align: center;
+}
+
+.cs-hero__logo {
+  width: auto;
+  height: clamp(2.75rem, 5.6vw, 4.5rem);
+  margin-bottom: clamp(0.75rem, 1.6vw, 1.25rem);
+  object-fit: contain;
+}
+
+.cs-hero__title {
+  font-size: clamp(2.25rem, 6vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.cs-hero__img {
+  width: min(100%, var(--hero-img-width));
+  height: auto;
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+}
+
+/* Entrance: the logo drops in with a little bounce, the title rises, then the
+   picture floats up and settles. Skipped for people who prefer reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .cs-hero__logo  { animation: cs-drop 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) 0.05s both; }
+  .cs-hero__title { animation: cs-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) 0.2s both; }
+  .cs-hero__img   { animation: cs-pop 1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.35s both; }
+}
+
+@keyframes cs-drop {
+  from { opacity: 0; transform: translateY(-1.5rem) scale(0.88); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes cs-rise {
+  from { opacity: 0; transform: translateY(1.5rem); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes cs-pop {
+  from { opacity: 0; transform: translateY(3rem) scale(0.96); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ==========================================================================
+   Long title + key facts
+   ========================================================================== */
+.cs-intro {
+  padding-top: var(--section);
+}
+
+.cs-statement {
+  max-width: 24em;
+  font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.cs-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem 1.5rem;
+  margin: clamp(2.25rem, 4.5vw, 3.5rem) 0 0;
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--line-soft);
+}
+
+.cs-facts dt {
+  margin-bottom: 0.35rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.cs-facts dd {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+}
+
+@media (min-width: 800px) {
+  .cs-facts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ==========================================================================
+   Story sections: title on the left, text on the right
+   ========================================================================== */
+.cs-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  padding-block: var(--section);
+  border-top: 1px solid var(--line);
+}
+
+.cs-section__title {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  line-height: 1.15;
+}
+
+.cs-section__body p {
+  max-width: 38rem;
+  margin: 0 0 1.25em;
+  font-size: clamp(1rem, 1.5vw, 1.1875rem);
+  line-height: 1.75;
+  color: var(--muted);
+}
+.cs-section__body p:last-child { margin-bottom: 0; }
+
+/* Wide sections put extra content under the title and text, across the full column */
+.cs-section--wide > :nth-child(n + 3) {
+  grid-column: 1 / -1;
+  margin-top: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+@media (min-width: 800px) {
+  .cs-section {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: clamp(2rem, 8vw, 6.25rem);
+  }
+}
+
+/* ==========================================================================
+   Wireframes
+   ========================================================================== */
+.cs-grid5 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+
+@media (min-width: 560px) {
+  .cs-grid5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 900px) {
+  .cs-grid5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+
+.cs-figure { margin: 0; }
+
+.cs-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: clamp(0.5rem, 1.2vw, 0.875rem);
+}
+
+.cs-figure figcaption,
+.cs-slide figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+/* ==========================================================================
+   Family feedback: five notes, each marked with a colour from the app
+   ========================================================================== */
+.cs-feedback {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(0.75rem, 1.6vw, 1.25rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cs-note {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: clamp(1.25rem, 2.4vw, 1.75rem);
+  border-radius: 1.25rem;
+  background: var(--surface);
+}
+
+.cs-note::before {
+  content: "";
+  width: 2rem;
+  height: 2rem;
+  margin-bottom: 0.9rem;
+  border-radius: 50%;
+  background: var(--dot, var(--tempo-orange));
+}
+.cs-note:nth-child(1) { --dot: var(--tempo-orange); }
+.cs-note:nth-child(2) { --dot: var(--tempo-blue); }
+.cs-note:nth-child(3) { --dot: var(--tempo-yellow); }
+.cs-note:nth-child(4) { --dot: var(--tempo-green); }
+.cs-note:nth-child(5) { --dot: var(--tempo-orange); }
+
+.cs-note__title {
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  line-height: 1.2;
+}
+
+.cs-note p {
+  margin: 0;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+@media (min-width: 560px) {
+  .cs-feedback { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cs-note:last-child { grid-column: 1 / -1; }
+}
+@media (min-width: 900px) {
+  .cs-feedback { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .cs-note { grid-column: span 2; }
+  .cs-note:nth-child(n + 4) { grid-column: span 3; }
+}
+
+/* ==========================================================================
+   Final screens: horizontal scroller
+   The first screen lines up with the page column, then the strip runs off the
+   right edge of the window so there's an obvious cue to keep scrolling.
+   ========================================================================== */
+.cs-screens {
+  padding-bottom: var(--section);
+}
+
+.cs-screens__top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+  padding-top: var(--section);
+  border-top: 1px solid var(--line);
+}
+
+.cs-screens__hint {
+  margin-top: 0.5rem;
+  color: var(--muted);
+}
+
+.cs-screens__controls {
+  display: flex;
+  flex: none;
+  gap: 0.5rem;
+}
+
+.cs-btn {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.cs-btn:hover:not(:disabled) { background: #1b1e23; }
+.cs-btn:disabled { opacity: 0.35; cursor: default; }
+
+.cs-scroller {
+  --edge: max(var(--gutter), calc((100% - var(--content)) / 2));
+  display: flex;
+  gap: clamp(1rem, 2.5vw, 2rem);
+  padding-inline: var(--edge);
+  padding-bottom: 1.25rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: var(--edge);
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+  cursor: grab;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cs-scroller { scroll-behavior: smooth; }
+}
+
+.cs-scroller.is-dragging {
+  cursor: grabbing;
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+  user-select: none;
+}
+
+.cs-slide {
+  flex: none;
+  margin: 0;
+  scroll-snap-align: start;
+}
+
+.cs-slide img {
+  width: auto;
+  max-width: none;
+  height: clamp(24rem, 46vw, 40rem);
+  -webkit-user-drag: none;
+  user-select: none;
+}

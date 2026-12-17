@@ -1,0 +1,114 @@
+/* ==========================================================================
+   About page
+   Loaded after styles.css, which provides the tokens, header, .container,
+   .rule and .section-title.
+   ========================================================================== */
+
+/* Marks the current page in the nav */
+.nav__links a[aria-current="page"] { color: var(--text); }
+
+/* ==========================================================================
+   About me: text on the left, one portrait on the right
+   ========================================================================== */
+.about-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+  padding-top: clamp(2.5rem, 6vw, 4.9rem);
+  padding-bottom: var(--section);
+}
+
+.about-hero__title {
+  margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+  font-size: clamp(2.75rem, 7vw, 5.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.about-hero__text p {
+  max-width: 34rem;
+  margin-bottom: 1.5em;
+  font-size: clamp(1rem, 1.5vw, 1.1875rem);
+  line-height: 1.75;
+  color: var(--muted);
+}
+.about-hero__text p:last-child { margin-bottom: 0; }
+
+.about-hero__photo { margin: 0; }
+
+.about-hero__photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+@media (min-width: 800px) {
+  .about-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: clamp(2rem, 8vw, 6.25rem);
+  }
+}
+
+/* ==========================================================================
+   Off the clock: four photos, with every second one stepped down a little
+   ========================================================================== */
+.offclock { padding-block: var(--section); }
+
+.offclock .section-title { margin-bottom: clamp(1.75rem, 3.75vw, 3rem); }
+
+.offclock__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.25rem, 2.4vw, 1.5rem) clamp(0.75rem, 2vw, 1.5rem);
+}
+
+.offclock__item { margin: 0; }
+
+.offclock__item img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.offclock__item figcaption {
+  margin-top: 0.75rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.125rem, 1.8vw, 1.375rem);
+  line-height: 1.2;
+}
+
+@media (min-width: 900px) {
+  .offclock__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .offclock__item:nth-child(even) { margin-top: clamp(1.5rem, 4vw, 3rem); }
+}
+
+/* ==========================================================================
+   Motion: the page eases in on load, and the photos tilt a little on hover.
+   Both are skipped for people who prefer reduced motion.
+   ========================================================================== */
+@media (prefers-reduced-motion: no-preference) {
+  .about-hero__title  { animation: about-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) 0.05s both; }
+  .about-hero__text p { animation: about-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) 0.2s both; }
+  .about-hero__text p:nth-of-type(2) { animation-delay: 0.3s; }
+  .about-hero__text p:nth-of-type(3) { animation-delay: 0.4s; }
+  .about-hero__photo  { animation: about-pop 1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.25s both; }
+}
+
+@keyframes about-rise {
+  from { opacity: 0; transform: translateY(1.5rem); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes about-pop {
+  from { opacity: 0; transform: translateY(2.5rem) scale(0.97); }
+  to   { opacity: 1; transform: none; }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .offclock__item img { transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .offclock__item:hover img { transform: rotate(-1.5deg) scale(1.02); }
+  .offclock__item:nth-child(even):hover img { transform: rotate(1.5deg) scale(1.02); }
+}

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maria | Web developer &amp; UX/UI designer</title>
+  <meta name="description" content="Maria is a web developer and UX/UI designer based in Pittsburgh, working at the University of Pittsburgh and Carnegie Mellon University.">
+  <meta name="theme-color" content="#0f1114">
+
+  <!-- Fonts: Cal Sans (headers) + Inter (body).
+       To self-host instead, drop the files in /fonts and add @font-face rules to styles.css. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/hero-fit.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to projects</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__logo" href="#top" aria-label="Maria Vilela, back to top">maria vilela</a>
+      <ul class="nav__links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)">Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero container">
+      <h1 class="hero__title">
+        <span class="hero__first">Maria</span>
+        <span class="face-tip"><img class="hero__face" src="images/notionface.png" alt=""><span class="face-tip__box" aria-hidden="true">made with Notion Faces!</span></span>
+        <span class="hero__last">Dantas Vilela</span>
+        <span class="hero__blurb">Web developer and UX/UI designer based in Pittsburgh.</span>
+      </h1>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ============ WORK ============ -->
+    <section class="work container" id="work" aria-labelledby="work-title">
+      <h2 class="section-title" id="work-title">Recent projects</h2>
+
+      <!--
+        IMAGE FILES (all in /images). Swap the placeholders for your real exports, keeping the same filenames.
+
+        Hero      notionface.png (your photo, shown as a circle next to your name; any square image works)
+        Tags      figmalogo.png · githublogo.png · indesignlogo.png (small tool logos, shown about 18px tall; square works best)
+        Tempo     tempologo.png · tempoone.png (left phone) · tempotwo.png (centre phone) · tempothree.png (right phone)
+        Spruce    sprucelogo.png · spruceone.png (left phone) · sprucetwo.png (middle) · sprucethree.png (right)
+        D.I.S.C.O. discologo.png · discoone.png (back window) · discotwo.png (middle) · discothree.png (front)
+        S.P.I.E.S. spieslogo.png · spiesone.png (laptop mockup)
+        About     aboutone.png (large) · abouttwo.png (top right) · aboutthree.png (bottom right)
+
+        Mockup images should include their own device frames and use transparent backgrounds.
+      -->
+      <div class="cards">
+
+        <a class="card card--wide card--tempo" href="tempo.html">
+          <div class="card__body">
+            <img class="card__logo" src="images/tempologo.png" alt="Tempo">
+            <h3 class="card__title">Gamifying exercise</h3>
+            <p class="card__desc">Turning my family’s tradition of motivating each other through competition into an app.</p>
+            <p class="card__meta">UX/UI design · Fall 2026</p>
+          </div>
+          <div class="stage">
+            <img src="images/tempoone.png" alt="">
+            <img src="images/tempotwo.png" alt="">
+            <img src="images/tempothree.png" alt="">
+          </div>
+        </a>
+
+        <a class="card card--spruce" href="projects/spruce.html">
+          <div class="card__body">
+            <img class="card__logo" src="images/sprucelogo.png" alt="Spruce">
+            <h3 class="card__title">Playgrounds for all</h3>
+            <p class="card__desc">Designing a product for a design jam with the theme “playground.”</p>
+            <p class="card__meta">UX/UI design · Spring 2026</p>
+          </div>
+          <div class="stage">
+            <img src="images/spruceone.png" alt="">
+            <img src="images/sprucetwo.png" alt="">
+            <img src="images/sprucethree.png" alt="">
+          </div>
+        </a>
+
+        <a class="card card--disco" href="projects/disco.html">
+          <div class="card__body">
+            <img class="card__logo" src="images/discologo.png" alt="D.I.S.C.O.">
+            <h3 class="card__title">Designing accessibly</h3>
+            <p class="card__desc">Building a website for the Design an Inclusive Spaceship Collaborative Operation.</p>
+            <p class="card__meta">Web development · Fall 2026</p>
+          </div>
+          <div class="stage">
+            <img src="images/discoone.png" alt="">
+            <img src="images/discotwo.png" alt="">
+            <img src="images/discothree.png" alt="">
+          </div>
+        </a>
+
+        <a class="card card--wide card--spies" href="projects/spies.html">
+          <div class="card__body">
+            <img class="card__logo" src="images/spieslogo.png" alt="S.P.I.E.S.">
+            <h3 class="card__title">Alternate reality</h3>
+            <p class="card__desc">Making an ARG for the Entertainment Technology Center at CMU.</p>
+            <p class="card__meta">Web development · Fall 2026</p>
+          </div>
+          <div class="stage">
+            <img src="images/spiesone.png" alt="">
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about container" id="about" aria-labelledby="about-title">
+      <div class="about__text">
+        <h2 class="section-title" id="about-title">About me</h2>
+        <p>I’m Maria, a student at the University of Pittsburgh studying Digital Narrative and Interactive Design, Computer Science, and English Literature.</p>
+        <p>I’ve spent a lot of my time in college trying to learn all the different sides of tech— from backend software engineering to game development to data analysis— before landing on what I truly love: web development, product design, and accessibility.</p>
+
+        <!-- Skill and tool tags. Tags with a logo use the small tool logos listed in the image list above. -->
+        <ul class="tags" aria-label="Skills and tools">
+          <li class="tag">UX design</li>
+          <li class="tag">UI design</li>
+          <li class="tag tag--tool"><img src="images/figmalogo.png" alt="">Figma</li>
+          <li class="tag">Web dev</li>
+          <li class="tag">WCAG</li>
+          <li class="tag tag--tool"><img src="images/githublogo.png" alt="">GitHub</li>
+          <li class="tag">Machine learning</li>
+          <li class="tag">Project management</li>
+          <li class="tag tag--tool"><img src="images/indesignlogo.png" alt="">Adobe InDesign</li>
+        </ul>
+      </div>
+
+      <div class="collage">
+        <img src="images/aboutone.png" alt="Maria smiling with her eyes closed, holding a pig-shaped piggy bank.">
+        <img src="images/abouttwo.png" alt="Portrait of Maria in a white collared shirt.">
+        <img src="images/aboutthree.png" alt="Maria in a cap and jacket standing in front of a city skyline.">
+        <span class="collage__emoji collage__emoji--horse" aria-hidden="true">🐴</span>
+        <span class="collage__emoji collage__emoji--plant" aria-hidden="true">🪴</span>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact container" id="contact" aria-labelledby="contact-title">
+      <h2 class="contact__title" id="contact-title">Let’s build something together.</h2>
+      <a class="contact__email" href="mailto:mariadvilela5@gmail.com">
+        mariadvilela5@gmail.com
+        <svg class="icon-arrow" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true"><path d="M2.5 9.5l7-7M3.5 2.5h6v6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <div class="contact__actions">
+        <!-- Replace "your-username" with your LinkedIn profile name (the end of your profile's web address) -->
+        <a class="btn" href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)">
+          LinkedIn
+        </a>
+        <a class="btn" href="resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)">
+          Resume
+        </a>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>

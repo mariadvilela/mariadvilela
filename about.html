@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Maria</title>
+  <meta name="description" content="About Maria, a web developer and UX/UI designer based in Pittsburgh.">
+  <meta name="theme-color" content="#0f1114">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__logo" href="index.html" aria-label="Maria Vilela, back to home">maria vilela</a>
+      <ul class="nav__links">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)">Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content">
+
+    <!--
+      IMAGE FILES (all in /images). Swap the placeholders for your real photos, keeping the same filenames.
+      All five are portrait photos with a 4:5 ratio (for example 1600 x 2000); they are cropped to fit if yours differ.
+
+      About me      aboutmeone.png   (portrait of you)
+      Off the clock travelone.png · dogone.png · musicone.png · readingone.png
+    -->
+
+    <!-- ============ ABOUT ME ============ -->
+    <section class="about-hero container" aria-labelledby="about-title">
+      <div class="about-hero__text">
+        <h1 class="about-hero__title" id="about-title">About me</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris.</p>
+      </div>
+
+      <figure class="about-hero__photo">
+        <img src="images/aboutthree.png" alt="Portrait of Maria.">
+      </figure>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ============ OFF THE CLOCK ============ -->
+    <section class="offclock container" aria-labelledby="offclock-title">
+      <h2 class="section-title" id="offclock-title">Off the clock</h2>
+
+      <div class="offclock__grid">
+        <figure class="offclock__item">
+          <img src="images/travel.png" alt="A photo from one of my trips.">
+          <figcaption>Travel</figcaption>
+        </figure>
+        <figure class="offclock__item">
+          <img src="images/dog.png" alt="My dog.">
+          <figcaption>My dog</figcaption>
+        </figure>
+        <figure class="offclock__item">
+          <img src="images/music.png" alt="A live music show.">
+          <figcaption>Live music</figcaption>
+        </figure>
+        <figure class="offclock__item">
+          <img src="images/reading.png" alt="A book I'm reading.">
+          <figcaption>Reading</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
